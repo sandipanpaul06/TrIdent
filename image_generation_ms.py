@@ -72,7 +72,7 @@ def image_gen(num_text_file, num_strands, dim, window_length, num_stride):
     for col_ in range(Dataset.shape[1]):
         col1 = list(Dataset.iloc[:, col_])
         
-        if sum(col1) >2 and sum(col1) < 196:
+        if sum(col1) >2 and sum(col1) < nS -2:
             dataset.append(col1)
             sites.append(Sites[col_])
             
